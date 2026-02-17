@@ -1,7 +1,7 @@
 task: hellaswag_prompt_variants_v6_formal
 include: hellaswag.yaml
 process_docs: !function utils.process_docs
-doc_to_text: "!function utils.formal_prompt"
+doc_to_text: !function utils.formal_prompt
 task_alias: formal
 metadata:
   version: 1.0

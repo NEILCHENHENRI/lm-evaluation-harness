@@ -1,6 +1,6 @@
 task: commonsenseqa_prompt_variants_v8_simplified
 include: default.yaml
-doc_to_text: "!function utils.simplified_prompt"
+doc_to_text: !function utils.simplified_prompt
 task_alias: simplified
 metadata:
   version: 1.0

@@ -99,8 +99,14 @@ def create_variant_yaml(dataset_config: dict, variant_name: str, variant_config:
     if dataset_config.get("needs_process_docs", False):
         yaml_lines.append("process_docs: !function utils.process_docs")
     
+    # CRITICAL FIX: Don't quote !function directives
+    if doc_to_text.startswith("!function"):
+        yaml_lines.append(f"doc_to_text: {doc_to_text}")  # NO QUOTES
+    else:
+        yaml_lines.append(f'doc_to_text: "{doc_to_text}"')  # WITH QUOTES
+
     yaml_lines.extend([
-        f'doc_to_text: "{doc_to_text}"',
+        # f'doc_to_text: "{doc_to_text}"',
         f"task_alias: {variant_config['alias']}",
         "metadata:",
         "  version: 1.0",

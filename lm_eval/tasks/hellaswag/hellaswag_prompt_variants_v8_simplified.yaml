@@ -1,7 +1,7 @@
 task: hellaswag_prompt_variants_v8_simplified
 include: hellaswag.yaml
 process_docs: !function utils.process_docs
-doc_to_text: "!function utils.simplified_prompt"
+doc_to_text: !function utils.simplified_prompt
 task_alias: simplified
 metadata:
   version: 1.0

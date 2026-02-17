@@ -1,6 +1,6 @@
 task: arc_prompt_variants_v7_scaffolded
 include: arc_challenge.yaml
-doc_to_text: "!function utils.scaffolded_prompt"
+doc_to_text: !function utils.scaffolded_prompt
 task_alias: scaffolded
 metadata:
   version: 1.0
