@@ -1,0 +1,13 @@
+group: arc_prompt_variants
+task:
+  - arc_prompt_variants_v0_baseline
+  - arc_prompt_variants_v1_minimal
+  - arc_prompt_variants_v2_explicit
+  - arc_prompt_variants_v3_metacognitive
+  - arc_prompt_variants_v4_polite
+  - arc_prompt_variants_v5_roleplay
+  - arc_prompt_variants_v6_formal
+  - arc_prompt_variants_v7_scaffolded
+  - arc_prompt_variants_v8_simplified
+metadata:
+  version: 1.0

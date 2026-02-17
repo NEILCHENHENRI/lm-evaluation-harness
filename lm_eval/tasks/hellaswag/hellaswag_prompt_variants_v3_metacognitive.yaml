@@ -1,0 +1,8 @@
+task: hellaswag_prompt_variants_v3_metacognitive
+include: hellaswag.yaml
+process_docs: !function utils.process_docs
+doc_to_text: "Think carefully about this question before answering.\n\nQuestion: {{query}}\n\nAnswer:"
+task_alias: metacognitive
+metadata:
+  version: 1.0
+  description: "Meta-cognitive prompt"

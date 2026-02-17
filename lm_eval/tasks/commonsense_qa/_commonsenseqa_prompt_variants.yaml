@@ -1,0 +1,13 @@
+group: commonsenseqa_prompt_variants
+task:
+  - commonsenseqa_prompt_variants_v0_baseline
+  - commonsenseqa_prompt_variants_v1_minimal
+  - commonsenseqa_prompt_variants_v2_explicit
+  - commonsenseqa_prompt_variants_v3_metacognitive
+  - commonsenseqa_prompt_variants_v4_polite
+  - commonsenseqa_prompt_variants_v5_roleplay
+  - commonsenseqa_prompt_variants_v6_formal
+  - commonsenseqa_prompt_variants_v7_scaffolded
+  - commonsenseqa_prompt_variants_v8_simplified
+metadata:
+  version: 1.0

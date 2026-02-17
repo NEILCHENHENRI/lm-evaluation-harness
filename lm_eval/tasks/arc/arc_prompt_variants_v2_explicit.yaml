@@ -1,0 +1,7 @@
+task: arc_prompt_variants_v2_explicit
+include: arc_challenge.yaml
+doc_to_text: "Read the following question carefully and select the correct answer from the choices provided.\n\nQuestion: {{question}}\n\nAnswer:"
+task_alias: explicit
+metadata:
+  version: 1.0
+  description: "Explicit instructions format"

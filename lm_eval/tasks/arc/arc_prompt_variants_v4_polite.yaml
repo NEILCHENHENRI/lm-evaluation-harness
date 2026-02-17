@@ -1,0 +1,7 @@
+task: arc_prompt_variants_v4_polite
+include: arc_challenge.yaml
+doc_to_text: "Please read the following question and provide the correct answer.\n\nQuestion: {{question}}\n\nAnswer:"
+task_alias: polite
+metadata:
+  version: 1.0
+  description: "Polite instruction style"

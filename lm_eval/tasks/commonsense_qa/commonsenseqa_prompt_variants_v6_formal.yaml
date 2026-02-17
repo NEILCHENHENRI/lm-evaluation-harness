@@ -1,0 +1,7 @@
+task: commonsenseqa_prompt_variants_v6_formal
+include: default.yaml
+doc_to_text: "!function utils.formal_prompt"
+task_alias: formal
+metadata:
+  version: 1.0
+  description: "LLM-generated formal/academic variant"

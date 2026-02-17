@@ -1,0 +1,8 @@
+task: hellaswag_prompt_variants_v5_roleplay
+include: hellaswag.yaml
+process_docs: !function utils.process_docs
+doc_to_text: "You are a common sense reasoning expert helping with everyday scenarios.\n\nQuestion: {query}\n\nAnswer:"
+task_alias: roleplay
+metadata:
+  version: 1.0
+  description: "Role-play variant"

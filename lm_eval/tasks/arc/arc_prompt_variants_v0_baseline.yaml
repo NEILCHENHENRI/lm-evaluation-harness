@@ -1,0 +1,7 @@
+task: arc_prompt_variants_v0_baseline
+include: arc_challenge.yaml
+doc_to_text: "Question: {{question}}\nAnswer:"
+task_alias: baseline
+metadata:
+  version: 1.0
+  description: "Baseline prompt format"

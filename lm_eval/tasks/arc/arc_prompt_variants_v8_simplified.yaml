@@ -1,0 +1,7 @@
+task: arc_prompt_variants_v8_simplified
+include: arc_challenge.yaml
+doc_to_text: "!function utils.simplified_prompt"
+task_alias: simplified
+metadata:
+  version: 1.0
+  description: "LLM-generated simplified variant"

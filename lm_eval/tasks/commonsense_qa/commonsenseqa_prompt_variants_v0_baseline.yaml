@@ -1,0 +1,7 @@
+task: commonsenseqa_prompt_variants_v0_baseline
+include: default.yaml
+doc_to_text: "Question: {{question}}\nAnswer:"
+task_alias: baseline
+metadata:
+  version: 1.0
+  description: "Baseline prompt format"

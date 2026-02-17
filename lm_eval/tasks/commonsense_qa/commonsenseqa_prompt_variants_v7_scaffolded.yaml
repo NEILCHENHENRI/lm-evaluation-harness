@@ -1,0 +1,7 @@
+task: commonsenseqa_prompt_variants_v7_scaffolded
+include: default.yaml
+doc_to_text: "!function utils.scaffolded_prompt"
+task_alias: scaffolded
+metadata:
+  version: 1.0
+  description: "LLM-generated with reasoning hints"

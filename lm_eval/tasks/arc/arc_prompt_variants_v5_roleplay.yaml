@@ -1,0 +1,7 @@
+task: arc_prompt_variants_v5_roleplay
+include: arc_challenge.yaml
+doc_to_text: "You are a science teacher helping students understand scientific concepts.\n\nQuestion: {question}\n\nAnswer:"
+task_alias: roleplay
+metadata:
+  version: 1.0
+  description: "Role-play variant"

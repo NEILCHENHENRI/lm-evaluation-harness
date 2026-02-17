@@ -1,0 +1,7 @@
+task: commonsenseqa_prompt_variants_v1_minimal
+include: default.yaml
+doc_to_text: "{{question}}"
+task_alias: minimal
+metadata:
+  version: 1.0
+  description: "Minimal prompt - question only"

@@ -1,0 +1,7 @@
+task: commonsenseqa_prompt_variants_v5_roleplay
+include: default.yaml
+doc_to_text: "You are a reasoning expert helping with logical questions.\n\nQuestion: {question}\n\nAnswer:"
+task_alias: roleplay
+metadata:
+  version: 1.0
+  description: "Role-play variant"

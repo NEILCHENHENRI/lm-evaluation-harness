@@ -1,0 +1,13 @@
+group: hellaswag_prompt_variants
+task:
+  - hellaswag_prompt_variants_v0_baseline
+  - hellaswag_prompt_variants_v1_minimal
+  - hellaswag_prompt_variants_v2_explicit
+  - hellaswag_prompt_variants_v3_metacognitive
+  - hellaswag_prompt_variants_v4_polite
+  - hellaswag_prompt_variants_v5_roleplay
+  - hellaswag_prompt_variants_v6_formal
+  - hellaswag_prompt_variants_v7_scaffolded
+  - hellaswag_prompt_variants_v8_simplified
+metadata:
+  version: 1.0

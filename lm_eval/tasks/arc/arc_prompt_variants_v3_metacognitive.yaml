@@ -1,0 +1,7 @@
+task: arc_prompt_variants_v3_metacognitive
+include: arc_challenge.yaml
+doc_to_text: "Think carefully about this question before answering.\n\nQuestion: {{question}}\n\nAnswer:"
+task_alias: metacognitive
+metadata:
+  version: 1.0
+  description: "Meta-cognitive prompt"
